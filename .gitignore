@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Real footage stays local (people are recognisable in it)
+real_videos/
+media/SwingTrack_real_swings*
+media/real_video_summary*
+media/analysis_*
